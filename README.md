@@ -7,7 +7,7 @@
 | Learning paradigm (method) | self_supervised |
 | weights_origin | workshop (trained here) |
 | evidence_level | smoke |
-| S verdict | **fail** (see table below) |
+| S verdict | **fail**, seed repeats 0/3 pass (see table below) |
 | Training / inference / checkpoint / functional validation | S check only / not_tested / not published / not_tested |
 <!-- registry:end -->
 
@@ -45,6 +45,7 @@ Part of the *Physical AI* model library of **Statera-Workshop** (PAI-SG Phase 4)
 | Metric | val IoU of occupied cells, 0.5-2 s ahead = **0.3672** (reference: chance / trivial baseline = 0.3949) |
 | Training loss, first 10 % → last 10 % | 1.13333 → 0.64615 |
 | Compute | 0.178 GPU-h on one RTX 4090, seed 777 |
+| Seed repeats (778-781) | 0/3 pass |
 
 ![training loss](results/curve.png)
 
